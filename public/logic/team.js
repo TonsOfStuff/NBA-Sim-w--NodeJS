@@ -152,11 +152,17 @@ export class Team{
             sub.sort((a,b) => (b.freeAgentValue - a.freeAgentValue));
         }
         
-        //this.startingLineup[0].usage -= 20;
+        this.startingLineup[0].usage -= 20;
+        if (this.startingLineup[0].usage < 50){
+            this.startingLineup[0].usage = 50;
+        }
         this.startingLineup = [];
 
         this.startingLineup.push(...sub.slice(0, 5));
-        //this.startingLineup[0].usage += 20;
+        this.startingLineup[0].usage += 20;
+        if (this.startingLineup[0].usage > 100){
+            this.startingLineup[0].usage = 100;
+        }
         this.lineup = [...this.startingLineup];
 
 

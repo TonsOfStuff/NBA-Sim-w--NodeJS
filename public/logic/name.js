@@ -22,7 +22,8 @@ export let fn = ["Robert", "James", "Tom", "Thomas", "Malone", "Max", "Darious",
     "Lance", "Stephon", "Stephen", "Rudy", "Clyde", "Dexter", "Jaylen", "Hayden", "Jalen", "Terrance", "Dante",
     "Andre", "Steph", "Cam", "Kendrick", "Cooper", "Carter", "Kaiden", "Shaedon", "Russell", "Carmelo", "Koby",
     "Kai", "Aiden", "Dylan", "Dennis", "Denis", "Contavious", "Dan", "Arthur", "Liam", "Noah", "Oliver", "Theo", "Theodore",
-    "Jerice", "Jermaine", "Jaxson", ""
+    "Jerice", "Jermaine", "Jaxson", "Tarris", "Victor", "Vincent", "Vince", "Leon", "Malaki", "Myles", "Malik", "Marvin",
+    "Jeremy", "Jared", "Jaden", "Jaydon", "Jayden", "Javon"
 ]
 
 export let ln = ["Williams", "Garland", "Brooks", "Banks", "James", "Bail", "Mase", "Hilm", "Monroe", "Obama", 
@@ -40,5 +41,7 @@ export let ln = ["Williams", "Garland", "Brooks", "Banks", "James", "Bail", "Mas
     "Wilson", "Dent", "Adams", "Sharon", "Mullin", "Maw", "Stephonson", "Stevenson", "Robertson", "Christianson",
     "Hurtz", "Hertz", "Brown", "Bowen", "McConnell", "Shannon", "Shannon Jr", "Quake", "Drummond", "Wilder", "Whitmore",
     "Hall", "Wall", "Clayton", "Clayton Jr", "Harper", "Caldwell", "Post", "Aspinall", "Banchero", "Young", "Brunson", "Cassell", "Vassell",
-    "Hansen", "Hawkins", "Henderson"
+    "Hansen", "Hawkins", "Henderson", "Lyles", "Hampton", "Hammond", "Harrington", "Hawthorne", "Hayes", "Hendrix", "Hensley", "Hickman", "Higgins",
+    "Wiggins", "Watford", "Williams Jr", "Williams Sr", "Curry", "Cunningham", "Davis", "Dawson", "Dayton", "Decker", "Dempsey", "Denning", "Denton", 
+    "Dickerson", "Donovan", "Douglas", "Drake", "Duncan", "Dunlap", "Durham", "Durden", "Eaton", "Ellis", "Emerson", "Evans"
 ]

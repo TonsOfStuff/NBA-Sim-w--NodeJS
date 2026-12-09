@@ -433,7 +433,7 @@ const wemby = new Player("Victor Wembanyama", "Two-way Defensive", 97, 91, 99, 9
 const doncic = new Player("Luka Doncic", "All Playmakers", 98, 96, 94, 86, 99, 62, 68, 56, 12, 44, 12, 38, 98, 99, 82, 88, 92, 92, 50, 12, 95, 90, 96, 88, 91, 90, 32, 99, 42, 33, 98, 87, 78, 38, 49, 99, 99, 99);
 const jokic = new Player("Nikola Jokic", "Playmaker Inside", 97, 94, 98, 84, 99, 73, 93, 90, 34, 13, 33, 41, 99, 99, 93, 81, 99, 99, 72, 80, 10, 2, 65, 82, 55, 55, 88, 60, 23, 41, 95, 98, 83, 38, 40, 97, 99, 99);
 const giannis = new Player("Giannis Antetokounmpo", "Inside All", 95, 79, 99, 70, 99, 93, 80, 72, 89, 53, 34, 41, 74, 86, 83, 82, 99, 99, 90, 90, 1, 1, 1, 2, 30, 33, 22, 10, 80, 84, 89, 94, 83, 36, 50, 97, 97, 99);
-const shai = new Player("Shai Gilgeous Alexander", "Slasher", 98, 90, 96, 90, 99, 83, 25, 17, 40, 80, 21, 33, 23, 14, 92, 90, 90, 83, 89, 89, 18, 17, 29, 37, 82, 79, 93, 6, 81, 66, 93, 98, 78, 36, 80, 95, 98, 99);
+const shai = new Player("Shai Gilgeous Alexander", "Slasher", 98, 90, 94, 90, 97, 83, 25, 17, 40, 80, 21, 33, 23, 14, 92, 90, 90, 83, 89, 89, 18, 27, 39, 67, 82, 79, 93, 6, 81, 66, 93, 98, 78, 36, 52, 95, 98, 99);
 const tatum = new Player("Jayson Tatum", "All Two-way", 95, 92, 94, 85, 93, 87, 34, 24, 75, 79, 44, 37, 82, 35, 82, 90, 94, 90, 86, 72, 13, 15, 82, 80, 34, 90, 32, 99, 75, 63, 81, 85, 80, 40, 34, 89, 92, 97);
 const ant = new Player("Anthony Edwards", "Slasher Shooter", 92, 96, 97, 83, 96, 80, 23, 19, 80, 75, 10, 34, 56, 28, 93, 90, 99, 93, 25, 29, 39, 59, 90, 82, 98, 93, 70, 34, 96, 22, 90, 88, 76, 41, 39, 93, 90, 99);
 const oscar = new Player("Oscar Robertson", "All Playmaker", 94, 83, 97, 90, 97, 53, 60, 32, 33, 72, 10, 48, 94, 96, 92, 87, 90, 97, 94, 99, 32, 10, 4, 7, 30, 33, 55, 11, 66, 69, 77, 90, 77, 33, 37, 92, 96, 99);
@@ -497,12 +497,12 @@ const pascalSiakam = new Player("Pascal Siakam","Slasher Post-player",86,78,88,8
 const jarrettAllen = new Player("Jarrett Allen","Defensive Post-player",80,0,90,70,78,95,92,88,90,30,20,35,60,50,70,75,88,85,40,38,0,0,0,0,68,65,72,0,82,80,80,75,78,40,38,85,80,90);
 const draymondGreen = new Player("Draymond Green","Defensive Playmaker",83,74,85,75,78,98,90,55,92,50,43,42,76,60,71,72,90,88,30,22,10,12,30,28,78,75,80,60,76,96,89,72,78,44,35,72,77,88);
 const klayThompson = new Player("Klay Thompson","Shooter",92,98,71,94,82,80,38,28,20,62,22,36,74,27,62,90,70,38,59,31,99,97,24,35,34,63,76,99,63,55,84,84,78,33,38,91,79,94);
-const cooperFlagg = new Player("Cooper Flagg","Two-way Defensive",93,79,88,76,85,94,85,40,82,65,60,38,58,42,75,73,78,76,60,58,80,78,75,74,70,68,72,78,86,71,81,85,81,39,38,93,88,99);
+const cooperFlagg = new Player("Cooper Flagg","Two-way Defensive",93,79,94,79,95,94,75,40,82,65,51,38,58,42,75,73,78,96,80,88,60,78,75,74,77,68,72,38,86,71,84,90,81,39,38,97,94,99);
 const deaaronFox = new Player("De'Aaron Fox","Slasher Playmaker",97,78,85,88,87,52,27,19,36,91,38,38,88,52,93,85,84,80,78,79,28,16,34,15,96,94,80,10,78,88,89,88,75,34,36,96,89,96);
 const michaelPorterJr = new Player("Michael Porter Jr","Shooter Slasher",90,91,82,88,90,72,31,22,37,60,18,20,28,2,82,93,84,80,13,14,40,28,78,76,23,28,39,95,63,40,73,73,82,40,22,87,71,94);
 const camThomas = new Player("Cam Thomas","Shooter",88,93,75,85,87,60,20,15,30,55,15,24,25,5,78,82,76,70,10,12,88,85,80,78,20,25,30,90,70,50,75,70,75,28,20,85,70,94);
 const stephonCastle = new Player("Stephon Castle","Playmaker Slasher",95,79,97,78,94,83,39,30,65,94,31,39,85,60,78,78,96,90,70,88,3,15,11,58,65,62,70,27,94,77,84,82,78,38,40,83,82,96);
-const dylanHarper = new Player("Dylan Harper","Two-way Slasher",90,81,97,81,89,80,28,15,53,86,28,36,80,25,79,78,95,87,60,62,13,21,12,76,60,68,62,45,80,71,77,84,78,41,39,87,80,95);
+const dylanHarper = new Player("Dylan Harper","Two-way Slasher",94,81,97,81,95,82,28,15,53,86,28,36,80,25,79,78,97,87,60,62,13,21,12,76,60,68,62,45,80,71,77,84,78,41,39,87,89,95);
 const jaredMcCain = new Player("Jared McCain","Slasher Shooter",88,90,80,80,82,51,12,10,21,80,16,38,78,50,82,80,85,80,82,84,78,76,82,80,78,76,80,85,90,78,82,83,75,39,36,90,85,95);
 const luDort = new Player("Lu Dort","Defensive",77,78,78,78,71,90,68,40,65,60,40,63,50,30,75,80,57,28,1,2,60,58,60,48,12,3,2,66,72,95,88,71,76,49,40,88,63,90);
 const alexCaruso = new Player("Alex Caruso","Defensive Playmaker",76,79,81,78,69,83,60,24,80,50,77,50,53,37,80,78,90,88,30,28,20,18,30,28,78,75,80,85,78,92,85,79,77,44,38,88,72,90);
@@ -535,6 +535,7 @@ const yaxelLendenborg = new Player("Yaxel Lendenborg", "Two-way Shooter", 88, 86
 const calebWilson = new Player("Caleb Wilson", "Slasher Shooter", 92, 88, 85, 82, 89, 70, 25, 18, 40, 82, 28, 39, 80, 48, 87, 82, 86, 82, 83, 85, 82, 80, 84, 82, 78, 74, 79, 86, 88, 72, 83, 73, 78, 35, 36, 91, 86, 94);
 const dariusAcuffJr = new Player("Darius Acuff Jr", "Shooter", 83, 80, 88, 82, 84, 78, 40, 30, 21, 50, 32, 30, 43, 52, 81, 81, 94, 72, 30, 40, 65, 70, 75, 45, 25, 13, 55, 88, 81, 63, 82, 80, 80, 42, 33, 81, 76, 90);
 const cameronBoozer = new Player("Cameron Boozer", "Post-player", 88, 80, 92, 78, 85, 90, 82, 50, 85, 22, 22, 42, 70, 52, 75, 80, 88, 86, 60, 58, 48, 46, 65, 68, 72, 70, 78, 82, 64, 60, 81, 77, 80, 40, 38, 88, 86, 92);
+const tyJerome = new Player("Ty Jerome", "Playmaker Shooter", 90, 93, 77, 85, 86, 52, 33, 25, 28, 79, 65, 44, 88, 78, 85, 80, 80, 58, 62, 51, 90, 89, 84, 89, 56, 75, 80, 88, 71, 89, 86, 78, 77, 36, 38, 85, 87, 89);
 //twoPt, threePt, inside, freeThrow, offensiveAbility, defensiveAbility, defensiveReb, offensiveReb, blockTen, stealTen, takeCharges, passingTen, passingAccuracy, passingEff, ballControl, catching, insideTen, closeTen, leftElbow, rightElbow, leftCorner, rightCorner, leftWing, rightWing, leftTwo, rightTwo, centerTwo, centerThree, vertical, hustle, stamina, height, foul, drawFoul, clutch, usage, potential
 
 let era = 9;
@@ -545,7 +546,7 @@ export let allPlayers = [michaelJordan, lebron, kareem, duncan, bird, magicJohns
     jalenGreen, tyreseMaxey, joshGiddey, alperenSengun, jaMorant, anthonyDavis, austinReaves, jalenWilliams, amenThompson, ausarThompson, zionWilliamson, dariusGarland, pascalSiakam, jarrettAllen,
     draymondGreen, klayThompson, cooperFlagg, deaaronFox, michaelPorterJr, camThomas, stephonCastle, dylanHarper, jaredMcCain, luDort, alexCaruso, isiahJoe, ajayMitchell, isaiahHartenstein, cadeCunningham,
     jalenDuren, derrickWhite, paoloBanchero, scottieBarnes, lauriMarkkanen, joshHart, devinVassell, evanMobley, konKnueppel, vjEdgecome, jalenJohnson, dysonDaniels, jamalMurray, tylerHerro, nazReid, brandonMiller, 
-    donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer
+    donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer, tyJerome
 ];
 
 if (era === 2){
@@ -571,7 +572,7 @@ if (era === 2){
         jalenGreen, tyreseMaxey, joshGiddey, alperenSengun, jaMorant, anthonyDavis, austinReaves, jalenWilliams, amenThompson, ausarThompson, zionWilliamson, dariusGarland, pascalSiakam, jarrettAllen,
         draymondGreen, klayThompson, cooperFlagg, deaaronFox, michaelPorterJr, camThomas, stephonCastle, dylanHarper, jaredMcCain, luDort, alexCaruso, isiahJoe, ajayMitchell, isaiahHartenstein, cadeCunningham,
         jalenDuren, derrickWhite, paoloBanchero, scottieBarnes, lauriMarkkanen, joshHart, devinVassell, evanMobley, konKnueppel, vjEdgecome, jalenJohnson, dysonDaniels, jamalMurray, tylerHerro, nazReid, 
-        brandonMiller, donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer
+        brandonMiller, donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer, tyJerome
     ]
 }else{
     //Current
@@ -580,7 +581,7 @@ if (era === 2){
         jalenGreen, tyreseMaxey, joshGiddey, alperenSengun, jaMorant, anthonyDavis, austinReaves, jalenWilliams, amenThompson, ausarThompson, zionWilliamson, dariusGarland, pascalSiakam, jarrettAllen,
         draymondGreen, klayThompson, cooperFlagg, deaaronFox, michaelPorterJr, camThomas, stephonCastle, dylanHarper, jaredMcCain, luDort, alexCaruso, isiahJoe, ajayMitchell, isaiahHartenstein, cadeCunningham,
         jalenDuren, derrickWhite, paoloBanchero, scottieBarnes, lauriMarkkanen, joshHart, devinVassell, evanMobley, konKnueppel, vjEdgecome, jalenJohnson, dysonDaniels, jamalMurray, tylerHerro, nazReid, 
-        brandonMiller, donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer
+        brandonMiller, donteDiVincenzo, ogAnunoby, mikalBridges, deniAvdija, toumaniCamara, yaxelLendenborg, calebWilson, dariusAcuffJr, cameronBoozer, tyJerome
     ]
 }
 let removePlayers = [...allPlayers];
@@ -604,7 +605,7 @@ const rockets = new Team("Houston Rockets", false, "HOU", [durant, yaoMing, alpe
 const spurs = new Team("San Antonio Spurs", false, "SAS", [wemby, duncan, manuGinobili, deaaronFox, stephonCastle, dylanHarper, devinVassell]);
 const magic = new Team("Orlando Magic", true, "ORL", [pennyHardaway, franzWagner, paoloBanchero]);
 const sixers = new Team("Philadelphia 76ers", true, "PHI", [joelEmbiid, iverson, jaylenBrown, moses, wilt, tyreseMaxey, vjEdgecome, lebron]);
-const grizzlies = new Team("Memphis Grizzlies", false, "MEM", [cameronBoozer]);
+const grizzlies = new Team("Memphis Grizzlies", false, "MEM", [cameronBoozer, tyJerome]);
 const warriors = new Team("Golden State Warriors", false, "GSW", [curry, andreIguodala, jimmyButler, draymondGreen, yaxelLendenborg]);
 const bucks = new Team("Milwaukee Bucks", true, "MIL", [oscar, tylerHerro]);
 const pistons = new Team("Detroit Pistons", true, "DET", [isiah, benWallace, ausarThompson, cadeCunningham, jalenDuren]);

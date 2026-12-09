@@ -899,7 +899,7 @@ export class Player{
             if (this.otherTeammates[i] === this){
                 continue;
             }
-            let passingAmount = this.otherTeammates[i].passTo + this.otherTeammates[i].usage + this.otherTeammates[i].avgPts;
+            let passingAmount = this.otherTeammates[i].passTo + this.otherTeammates[i].usage * 1.5 + this.otherTeammates[i].avgPts;
 
             if (this.otherTeammates[i].arch.includes("All")){
                 passingAmount += 1;
