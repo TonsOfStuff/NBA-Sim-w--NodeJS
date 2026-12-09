@@ -536,8 +536,8 @@ const calebWilson = new Player("Caleb Wilson", "Slasher Shooter", 92, 88, 85, 82
 const dariusAcuffJr = new Player("Darius Acuff Jr", "Shooter", 83, 80, 88, 82, 84, 78, 40, 30, 21, 50, 32, 30, 43, 52, 81, 81, 94, 72, 30, 40, 65, 70, 75, 45, 25, 13, 55, 88, 81, 63, 82, 80, 80, 42, 33, 81, 76, 90);
 const cameronBoozer = new Player("Cameron Boozer", "Post-player", 88, 80, 92, 78, 85, 90, 82, 50, 85, 22, 22, 42, 70, 52, 75, 80, 88, 86, 60, 58, 48, 46, 65, 68, 72, 70, 78, 82, 64, 60, 81, 77, 80, 40, 38, 88, 86, 92);
 const tyJerome = new Player("Ty Jerome", "Playmaker Shooter", 90, 93, 77, 85, 86, 52, 33, 25, 28, 79, 65, 44, 88, 78, 85, 80, 80, 58, 62, 51, 90, 89, 84, 89, 56, 75, 80, 88, 71, 89, 86, 78, 77, 36, 38, 85, 87, 89);
-const ajDybansta = new Player("AJ Dybansta", "Slasher Shooter", 88, 90, 86, 82, 88, 70, 25, 18, 40, 82, 28, 48, 30, 18, 87, 82, 56, 62, 73, 85, 82, 80, 34, 32, 18, 24, 59, 86, 88, 72, 83, 76, 76, 35, 36, 91, 86, 91);
-const darrynPeterson = new Player("Darryn Peterson", "Two-way Slasher", 89, 88, 93, 77, 89, 75, 30, 22, 57, 77, 18, 38, 25, 30, 86, 81, 93, 68, 40, 32, 34, 20, 68, 56, 28, 36, 81, 88, 90, 89, 84, 82, 76, 38, 41, 93, 90, 97);
+const ajDybansta = new Player("AJ Dybansta", "Slasher Shooter", 88, 90, 86, 82, 88, 70, 25, 18, 40, 82, 28, 48, 30, 18, 87, 82, 56, 62, 73, 85, 82, 80, 34, 32, 18, 24, 59, 86, 88, 72, 83, 76, 81, 35, 36, 91, 86, 91);
+const darrynPeterson = new Player("Darryn Peterson", "Two-way Slasher", 89, 88, 93, 77, 89, 75, 30, 22, 57, 77, 18, 38, 25, 30, 86, 81, 93, 68, 40, 32, 34, 20, 68, 56, 28, 36, 81, 88, 90, 89, 84, 82, 78, 38, 41, 93, 90, 97);
 //twoPt, threePt, inside, freeThrow, offensiveAbility, defensiveAbility, defensiveReb, offensiveReb, blockTen, stealTen, takeCharges, passingTen, passingAccuracy, passingEff, ballControl, catching, insideTen, closeTen, leftElbow, rightElbow, leftCorner, rightCorner, leftWing, rightWing, leftTwo, rightTwo, centerTwo, centerThree, vertical, hustle, stamina, height, foul, drawFoul, clutch, usage, potential
 
 let era = 9;
